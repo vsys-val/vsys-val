@@ -72,6 +72,6 @@ A R$ 50 por hora, essas 30 horas valem R$ 1.500. Descontando R$ 300 de manutenç
 
 Escreva para [versys.reggentia@gmail.com](mailto:versys.reggentia@gmail.com) e conte o que você quer vender ou qual tarefa mais toma tempo da sua equipe.
 
-**Outros repositórios** · [Visão computacional](https://github.com/vsys-val/computer-vision-fundamentals) · [Java e Docker](https://github.com/vsys-val/spring-park-api) · [Linux](https://github.com/vsys-val/linux-cli-survival-kit)
+Também estudo visão computacional e Linux. Para ver mais código, conheça o [Spring Park API, em Java com Docker](https://github.com/vsys-val/spring-park-api).
 
 <sub>**EN** · I’m a technology consultant and entrepreneur in Rio de Janeiro. I build digital products and automate manual work. [Explore my portfolio in English](https://vsys-val.github.io/?lang=en)</sub>
