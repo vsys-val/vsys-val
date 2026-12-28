@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" color="#17160f">
+<title>casa</title>
+<rect width="64" height="64" rx="16" fill="#ffca20"/>
+<g stroke="#17160f" stroke-width="3.6" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M10 30L32 11l22 19M16 26v26h32V26M27 52V37h10v15"/></g>
+</svg>
